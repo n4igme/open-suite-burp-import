@@ -83,6 +83,7 @@ Real files, counts only (never a request):
 | `2025-07-28.burp` | 213 | 4 MB | 61 | 61 (544 KB) | 13 ms |
 | `2026-04-27.burp` | 221 | 16 MB | 257 | 255 (4.75 MB) | 36 ms |
 | `2026-09-10.burp` | 227 | 16 MB | 359 | 351 (4.07 MB) | 44 ms |
+| `2025-06-26.burp` | 222 | **1.6 GB** | 7,369 | 7,063 (1.53 GB) | 3.9 s |
 
 `RealProjectCheck` imports a real project file and prints counts only — schema,
 sizes, exchanges, response bytes — never a request, because an engagement's
