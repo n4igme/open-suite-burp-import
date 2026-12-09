@@ -76,6 +76,14 @@ SUITE_JAR=/path/to/opensuite.jar ./test.sh
 Last run against an Open Suite jar built from upstream `main`: **19 checks, 0
 failed**.
 
+Real files, counts only (never a request):
+
+| file | schema | size | exchanges | with responses | time |
+|---|---|---|---|---|---|
+| `2025-07-28.burp` | 213 | 4 MB | 61 | 61 (544 KB) | 13 ms |
+| `2026-04-27.burp` | 221 | 16 MB | 257 | 255 (4.75 MB) | 36 ms |
+| `2026-09-10.burp` | 227 | 16 MB | 359 | 351 (4.07 MB) | 44 ms |
+
 `RealProjectCheck` imports a real project file and prints counts only — schema,
 sizes, exchanges, response bytes — never a request, because an engagement's
 hosts are the client's:
